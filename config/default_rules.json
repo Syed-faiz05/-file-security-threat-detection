@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "max_file_scan_bytes": 1048576,
+  "suspicious_extensions": {
+    "high_risk": [
+      ".exe",
+      ".dll",
+      ".bat",
+      ".cmd",
+      ".ps1",
+      ".vbs",
+      ".vbe",
+      ".js",
+      ".jse",
+      ".wsf",
+      ".scr",
+      ".sh",
+      ".msi",
+      ".hta"
+    ],
+    "medium_risk": [
+      ".zip",
+      ".rar",
+      ".7z",
+      ".iso",
+      ".img",
+      ".docm",
+      ".xlsm",
+      ".pptm",
+      ".jar"
+    ]
+  },
+  "benign_document_extensions": [
+    ".txt",
+    ".pdf",
+    ".doc",
+    ".docx",
+    ".xls",
+    ".xlsx",
+    ".ppt",
+    ".pptx",
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".gif",
+    ".csv",
+    ".json",
+    ".xml",
+    ".md"
+  ],
+  "benign_compound_extensions": [
+    ".tar.gz",
+    ".tar.bz2",
+    ".tar.xz",
+    ".tar.zst"
+  ],
+  "simulated_signatures": {
+    "hashes": [
+      {
+        "id": "SIM-HASH-001",
+        "sha256": "7a89cdbc0b385f173895c3f2a3cfeaa83bcf5f02151d1205f44d17903cd149b8",
+        "description": "Harmless synthetic test fixture signature (SHA-256 of benign test marker)",
+        "severity": "CRITICAL"
+      }
+    ],
+    "patterns": [
+      {
+        "id": "SIM-PAT-001",
+        "pattern": "SIMULATED-THREAT-TEST-SIGNATURE-V1",
+        "description": "Harmless synthetic marker string used for defensive signature tests",
+        "severity": "CRITICAL"
+      }
+    ]
+  },
+  "classification": {
+    "double_extension_severity": "HIGH",
+    "high_risk_extension_severity": "MEDIUM",
+    "medium_risk_extension_severity": "LOW",
+    "multi_finding_escalation": true
+  }
+}
